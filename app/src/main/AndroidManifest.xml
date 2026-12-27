@@ -12,7 +12,7 @@
         android:name=".AxApp"
         android:hardwareAccelerated="true"
         android:allowBackup="false"
-        android:label="AX EMOTE SERVER"
+        android:label="AX EMOTE 2027"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
         android:theme="@style/AppTheme"
