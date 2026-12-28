@@ -38,7 +38,7 @@ import java.util.UUID
  */
 object WebViewStore {
     const val WEBSITE = "https://ax-emote-ultra-v3.onrender.com/"
-    private const val HOST = "ax-emote-ultra-v3.onrender.com/"
+    private const val HOST = "ax-emote-ultra-v3.onrender.com"
     private const val REFRESH_SCHEME = "axrefresh"
 
     var webView: WebView? = null
@@ -277,7 +277,7 @@ object WebViewStore {
             return true
         }
         if (scheme == "about" || scheme == "data") return false
-        if (scheme == "https" && uri.host == HOST) return false
+        if ((scheme == "https" || scheme == "http") && uri.host == HOST) return false
         try {
             val i = Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             app?.startActivity(i)
